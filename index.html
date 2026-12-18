@@ -17,7 +17,7 @@ document.addEventListener('error',function(event){
  img.onerror=null;img.removeAttribute('onerror');img.hidden=false;img.style.display='';img.src=placeholder;img.title=entry.name+'：圖片暫時無法載入';
 },true);
 })();
-</script><meta name="theme-color" content="#246b56"><title>星芽學園｜v27 午餐檢查完成自動返回</title><style>@charset "UTF-8";
+</script><meta name="theme-color" content="#246b56"><title>星芽學園｜v28 即點即亮與本機進度</title><style>@charset "UTF-8";
 :root{--ink:#243d35;--muted:#718078;--green:#276f58;--mint:#e8f3e9;--line:#e2e8df;--cream:#faf9f4;--gold:#bb8a38;--shadow:0 8px 32px #28463509}*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:"Microsoft JhengHei","PingFang TC",sans-serif;font-size:15px}button,input,textarea,select{font:inherit}button{cursor:pointer;touch-action:manipulation}button:disabled{cursor:not-allowed;opacity:.45}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #dca44b;outline-offset:3px}input,textarea{border:1px solid #cdd9cd;border-radius:10px;padding:11px;background:white;color:var(--ink);min-width:0}input[type=checkbox]{width:18px;height:18px;accent-color:var(--green);vertical-align:middle}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(24px,2.5vw,36px);letter-spacing:-1px;margin-bottom:10px;line-height:1.45}h2{font-size:22px}p{line-height:1.8}small{font-size:12px}a{color:var(--green)}[hidden]{display:none!important}.sidebar{position:fixed;inset:0 auto 0 0;width:216px;background:#f0f3ea;border-right:1px solid var(--line);padding:30px 20px;display:flex;flex-direction:column}.brand{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--ink);font-size:23px;font-weight:bold}.brand small{display:block;font-size:11px;letter-spacing:2px;margin-top:8px;font-weight:normal;color:var(--muted)}.brand-icon{color:#fff;background:var(--green);padding:8px 12px;border-radius:16px;font-size:30px}.side-label{font-size:12px;letter-spacing:2px;color:var(--muted);margin:44px 12px 15px}.nav-item{display:block;border:0;background:transparent;padding:16px 12px;text-align:left;width:100%;color:#62776a;border-radius:12px;margin-bottom:7px;font-weight:bold}.nav-item.active{background:var(--green);color:white;box-shadow:0 4px 12px #276f5818}.side-bottom{margin-top:auto;text-align:center;color:#52695b}.side-bottom img{width:120px;height:120px;object-fit:contain}.side-bottom p{font-size:14px;line-height:1.8}.version{font-size:10px;color:#829184}.workspace{margin-left:216px}.topbar{min-height:77px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:15px 36px;gap:12px;background:#ffffffa8}.topbar>span{font-weight:bold}.header-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}#syncStatus{font-size:12px;color:var(--green);background:var(--mint);padding:7px 11px;border-radius:30px}.button{background:var(--green);color:#fff;border:1px solid transparent;border-radius:10px;padding:12px 18px;font-weight:bold;min-height:44px;white-space:nowrap}.button:hover{filter:brightness(.95)}.button.ghost{background:#fff;color:var(--green);border-color:#cdd9cd}.button.small{font-size:12px;padding:9px 12px;min-height:36px}.button.danger{color:#af4f40;border-color:#eccfc8}.text-button{border:0;background:transparent;color:var(--green);padding:8px}main{padding:22px 36px 32px;max-width:1650px;margin:auto}.notice{background:#fff3db;color:#866126;border:1px solid #ecdbb4;padding:11px 16px;border-radius:10px;font-size:12px;line-height:1.7;margin-bottom:28px}.notice.error{background:#fff0eb;color:#a44432;border-color:#e8b7aa}.page-heading{display:flex;justify-content:space-between;align-items:center;gap:18px;margin:18px 0 30px}.page-heading>div:last-child{display:flex;gap:10px}.page-heading p{font-size:13px;color:var(--muted);margin-bottom:0}.eyebrow{display:block;color:#839880;font-size:10px;letter-spacing:2px;margin-bottom:12px}.stats{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border:1px solid var(--line);padding:24px 10px;border-radius:16px;box-shadow:var(--shadow);margin-bottom:30px}.stats>div{padding:0 24px;border-right:1px solid var(--line)}.stats>div:last-child{border:0}.stats span{font-size:12px;color:var(--muted);display:block;margin-bottom:10px}.stats strong{font-size:28px;font-weight:600}.stats small{font-size:12px;font-weight:normal;color:var(--muted)}.roster-toolbar{display:flex;align-items:center;gap:16px;margin:12px 0}.roster-toolbar p{color:var(--muted);font-size:12px;margin:0}.segmented{display:flex;gap:4px;background:#eaf0e6;border-radius:11px;padding:4px}.segmented button{background:none;border:0;border-radius:8px;padding:10px 15px;color:#667d6e;font-weight:bold;white-space:nowrap}.segmented button.active{background:white;color:var(--green);box-shadow:0 2px 7px #28463512}.search{margin-left:auto;display:flex;gap:8px;align-items:center;background:white;padding:0 10px;border:1px solid var(--line);border-radius:9px}.search input{border:0;padding:10px 0;font-size:12px;width:160px}.list-heading{display:flex;justify-content:space-between;align-items:center;margin:14px 0;color:var(--muted);font-size:12px}.student-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}.student-card{position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);transition:transform .18s,border-color .18s}.student-card.selected{border:2px solid var(--green);background:#fcfffa}.card-top{padding:16px 16px 0;display:flex;align-items:center;gap:7px}.card-top label{font-weight:bold;font-size:14px;flex:1}.no{font-size:11px;color:#819487;margin-right:4px}.level{font-size:10px;color:var(--green);background:var(--mint);padding:4px 7px;border-radius:6px;white-space:nowrap}.pet-link{border:0;background:transparent;display:block;width:100%;padding:0}.pet-image{display:block;width:100%;height:154px;object-fit:contain;padding:9px 20px;filter:drop-shadow(0 6px 6px #a3a07812)}.pet-title{text-align:center;font-size:11px;color:#9b855f;margin:0 0 10px;min-height:16px}.progress-wrap{margin:0 16px}.progress{height:5px;border-radius:8px;background:#edf1e8;overflow:hidden}.progress>span{display:block;height:100%;background:#95bb81;border-radius:8px}.progress-label{font-size:10px;display:flex;justify-content:space-between;color:#839080;margin:6px 0 12px}.wallets{display:flex;justify-content:center;gap:17px;padding:10px;background:#fafbf7;margin:0 14px 12px;border-radius:9px;font-size:11px}.wallets strong{font-size:19px;margin-left:4px}.wallets .reward{color:#b48636}.card-actions{display:flex;gap:8px;padding:0 14px 14px}.card-actions button{border:0;padding:9px;border-radius:8px;font-weight:bold;min-height:40px}.quick{flex:1;color:var(--green);background:#e8f4e8}.summon-orb{width:42px;background:radial-gradient(circle at 35% 30%,#ac8acb,#614d84);color:#fff!important;border-radius:50%!important;font-size:20px;box-shadow:inset 0 0 0 2px #dac793}.batch-bar{position:sticky;bottom:12px;display:flex;align-items:center;gap:10px;margin:15px 36px 0;background:#fff;border:1px solid #d5dfd0;border-radius:14px;padding:14px 18px;box-shadow:0 5px 30px #29413115;z-index:10}.batch-bar>div{margin-right:auto;min-width:140px}.batch-bar strong{font-size:13px;display:block}.batch-bar span{font-size:10px;color:var(--muted);display:block;margin-top:4px}.amount-label{display:flex;align-items:center;gap:8px;font-size:12px;white-space:nowrap}.amount-label input{width:65px;padding:10px 7px;text-align:center}.note-input{width:220px;font-size:11px}.batch-bar .button{font-size:12px;padding:12px}.pet-banner{background:linear-gradient(110deg,#edf2e3,#fff3de);border:1px solid #e1e7d7;border-radius:20px;padding:28px;margin-bottom:25px;display:flex;align-items:center;justify-content:space-between;gap:20px}.pet-banner p{color:#788569;font-size:13px;margin:0}.showcase .pet-image{height:210px}.showcase .card-top label{font-size:17px}.showcase .card-actions .quick{background:#f6eedf;color:#9c7436}.section-top{display:flex;justify-content:space-between;align-items:center}.section-top span{font-size:12px;color:var(--muted)}.history-row{background:white;border:1px solid var(--line);padding:18px;border-radius:12px;margin:10px 0;display:flex;justify-content:space-between;gap:15px}.history-row p{margin:3px 0;color:var(--muted);font-size:12px}.history-row time{font-size:11px;color:var(--muted);white-space:nowrap}.settings-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:25px}.panel h2{font-size:19px}.panel label{display:block;font-size:12px;margin:18px 0}.panel label input{display:block;width:100%;margin-top:9px}.help{font-size:12px;color:var(--muted);line-height:1.9}.button-row{display:flex;gap:10px;flex-wrap:wrap}.skill-row{border-top:1px solid var(--line);padding:12px 0;font-size:12px;line-height:1.8}.skill-row strong{color:var(--green)}.empty{grid-column:1/-1;padding:60px 20px;text-align:center;background:#fff;border:1px dashed #d5dfce;border-radius:15px;color:var(--muted)}footer{text-align:center;padding:22px;font-size:10px;color:#91a08e}dialog{border:1px solid #d8dfd1;border-radius:22px;padding:32px;max-width:min(860px,94vw);max-height:91vh;color:var(--ink);box-shadow:0 24px 120px #172a3655}dialog::backdrop{background:#122c2ac4;backdrop-filter:blur(5px)}.dialog-close{position:absolute;right:15px;top:10px;border:0;background:none;font-size:28px;color:#839181}.dialog-title{padding-right:28px}.dialog-body{min-width:min(560px,77vw)}.dialog-body textarea{width:100%;height:190px}.dialog-body input:not([type=checkbox]){width:100%}.dialog-body .button-row{margin-top:20px}.detail-layout{display:grid;grid-template-columns:220px 1fr;gap:24px;align-items:center}.detail-pet{width:220px;height:240px;object-fit:contain}.detail-wallet{background:var(--mint);border-radius:12px;padding:16px;display:flex;gap:20px}.detail-wallet strong{font-size:25px}.detail-wallet small{display:block;color:var(--muted);margin-top:5px}.sign-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.sign-choice{background:#fafbf5;border:1px solid var(--line);border-radius:12px;padding:8px;color:var(--ink)}.sign-choice img{width:100%;height:100px;object-fit:contain}.sign-choice strong{display:block;font-size:13px}.sign-choice small{color:var(--muted)}.sign-preview{display:flex;gap:8px;overflow:auto;margin:15px 0}.sign-preview div{min-width:90px;text-align:center}.sign-preview img{width:90px;height:100px;object-fit:contain}.sign-preview small{display:block}.inventory{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:18px 0}.mini-card{padding:13px;background:#faf7ee;border:1px solid #e3dccb;border-radius:12px;text-align:center;line-height:1.6}.mini-card img{width:100%;height:90px;object-fit:contain}.mini-card strong{display:block;font-size:13px}.mini-card small{font-size:10px}.mini-card .button{width:100%;margin-top:8px}.draw-record{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}.draw-record h3{font-size:13px}.draw-record p{font-size:12px;color:var(--muted)}#summonDialog{padding:0;width:96vw;max-width:1600px;height:94vh;max-height:94vh;background:#faf9f4;overflow:hidden}#summonDialog[open]{display:flex;flex-direction:column}.summon-top{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;gap:10px;background:#fff}.summon-top span{font-size:12px;margin-left:15px;color:#936c29}.skill-control{padding:10px 20px;background:#eaf2e5;font-size:12px;display:flex;gap:20px;align-items:center}.skill-control span{color:#5e775f}#summonFrame{border:0;flex:1;width:100%;min-height:0;background:#211308}.pending-area{padding:15px 25px;max-height:45vh;overflow:auto;background:#fff7df;border-block:1px solid #dfca95}.pending-area h3{font-size:16px}.pending-area .inventory{margin:8px 0;grid-template-columns:repeat(auto-fit,minmax(100px,180px))}#toast{position:fixed;bottom:28px;left:50%;transform:translateX(-50%) translateY(120px);background:#233f35;color:white;padding:14px 24px;border-radius:12px;z-index:1000;box-shadow:var(--shadow);max-width:85vw;transition:transform .2s;font-size:14px;line-height:1.7}#toast.visible{transform:translateX(-50%) translateY(0)}#busyIndicator{position:fixed;right:20px;bottom:20px;z-index:999;background:#fff3d3;border:1px solid #d7bc7b;padding:12px 18px;border-radius:10px;font-size:12px}.error-text{color:#ac483a}.evolve{animation:appear .7s ease-out}@keyframes appear{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
 @media(min-width:1600px){.student-grid{grid-template-columns:repeat(5,1fr)}}@media(max-width:1200px){.sidebar{width:175px;padding:28px 14px}.brand{font-size:19px}.workspace{margin-left:175px}main{padding:20px}.topbar{padding:15px 20px}.batch-bar{margin:12px 20px;flex-wrap:wrap}.note-input{width:180px}.page-heading{align-items:flex-start;flex-direction:column}.roster-toolbar{flex-wrap:wrap}.roster-toolbar p{order:3;width:100%}.student-grid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}}
 @media(max-width:760px){.sidebar{position:static;width:100%;padding:14px 16px;display:block;border:0;border-bottom:1px solid var(--line)}.brand{font-size:19px}.brand small{display:inline;margin-left:10px;letter-spacing:0}.brand-icon{font-size:20px;padding:5px 9px}.side-label,.side-bottom{display:none}#nav{display:flex;gap:4px;margin-top:15px}.nav-item{padding:10px 4px;text-align:center;font-size:12px;margin:0}.workspace{margin:0}.topbar{padding:12px 16px;align-items:flex-start;flex-direction:column;gap:8px}.header-actions{gap:6px}.button.small{font-size:11px}main{padding:16px}h1{font-size:25px}.page-heading{margin:15px 0 20px}.page-heading>div:last-child{width:100%}.page-heading .button{flex:1;font-size:12px}.stats{padding:18px 4px;margin-bottom:22px;grid-template-columns:repeat(2,1fr);gap:20px}.stats>div{padding:0 18px}.stats>div:nth-child(2){border:0}.stats strong{font-size:24px}.student-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card-top{padding:12px 9px 0;gap:3px}.card-top label{font-size:12px}.card-top input{width:15px;height:15px}.level{padding:4px;font-size:9px}.pet-image{height:132px;padding:8px 12px}.wallets{gap:10px;margin:0 8px 10px;font-size:10px}.wallets strong{font-size:17px}.card-actions{padding:0 8px 10px;gap:7px}.progress-wrap{margin:0 9px}.card-actions .quick{font-size:12px}.search{flex:1}.search input{width:110px;flex:1}.segmented button{font-size:12px;padding:9px}.roster-toolbar{gap:8px}.batch-bar{margin:10px 12px;bottom:6px;padding:12px;gap:8px}.batch-bar>div{flex:1}.batch-bar .note-input{width:100%;order:5}.batch-bar .button{flex:1}.amount-label{font-size:11px}.batch-bar #batchHint{display:none}.settings-grid{grid-template-columns:1fr}.panel{padding:20px}.pet-banner{padding:20px;flex-direction:column;align-items:flex-start}.showcase .pet-image{height:160px}.showcase .card-top label{font-size:12px}.history-row{flex-direction:column;gap:6px}.detail-layout{grid-template-columns:1fr;gap:8px}.detail-pet{width:100%;height:210px}.sign-grid{grid-template-columns:repeat(3,1fr)}dialog{padding:24px;max-width:95vw}.dialog-body{min-width:0;width:78vw}.summon-top{padding:8px 12px;flex-wrap:wrap}.summon-top span{margin:5px 0;display:block}.skill-control{flex-direction:column;gap:4px;align-items:flex-start;padding:8px 12px}.summon-top .button{font-size:12px;padding:8px}.pending-area{max-height:50vh;padding:12px}.inventory{grid-template-columns:repeat(2,1fr)}.notice{margin-bottom:16px}.section-top{align-items:flex-start;flex-direction:column}footer{font-size:9px;padding:15px}}
@@ -1199,6 +1199,24 @@ function settlePetRewards(s,d,settings){
 
 function apply(input,op){
  validate(input);if(input.opIds.includes(op.id))return clone(input);
+ if(op.type==='activity-batch'){
+  if(op.expectedRevision!==input.revision)fail('雲端班級已有更新，請重新核對後再結算或同步');
+  if(!['lunch','recess'].includes(op.scope)||!Array.isArray(op.operations)||op.operations.length>500)fail('批次進度格式不符');
+  const allowed=op.scope==='lunch'?['lunch-step','lunch-approve','lunch-appoint','lunch-retry','lunch-reset-day','lunch-undo-reset']:['recess-pass','recess-reset'];
+  const finals=op.scope==='lunch'?['lunch-settle','lunch-settings','lunch-job-settings']:['recess-config'];
+  let working=clone(input);
+  for(const command of op.operations){
+   if(!command||!allowed.includes(command.type)||command.date!==dayKey(op.time))fail('本機進度日期或操作不符，請先核對');
+   working=apply(working,Object.hasOwn(command,'expectedRevision')?{...command,expectedRevision:working.revision}:command);
+  }
+  if(op.command){
+   if(!finals.includes(op.command.type)||op.command.date!==dayKey(op.time))fail('老師儲存操作不符');
+   working=apply(working,{...op.command,...(Object.hasOwn(op.command,'expectedRevision')?{expectedRevision:working.revision}:{})});
+  }
+  working.revision=input.revision+1;working.opIds=[op.id,...working.opIds].slice(0,800);
+  return validate(working);
+ }
+
  safeText(op.id,100,'操作代碼');int(op.time,0,9e15,'操作時間');
  const st=clone(input);st.students.forEach(s=>{normalizeGrowth(s,st.settings);migrateHome(s);});(st.removedStudents||[]).forEach(migrateHome);const previousUndo=st.undo;st.undo=null;let message='',detail='';
  const find=id=>st.students.find(s=>s.id===id)||fail('找不到學生');
@@ -2311,14 +2329,98 @@ render=function(){previousRender();renderRoom();};
 })();
 
 </script>
+<script>
+/* Classroom activity drafts: small local operation journal, no cloud write per tap. */
+const FastActivity=(()=>{
+ 'use strict';
+ const localTypes=new Set(['lunch-step','lunch-approve','lunch-appoint','lunch-retry','lunch-reset-day','lunch-undo-reset','recess-pass','recess-reset']);
+ let loadedKey='',journal=null,cache=null,cacheBase=null,cacheKey='',storageFailure='',conflicts={},readyAccounts=new Set();
+ const scopeOf=type=>type.startsWith('lunch-')?'lunch':'recess';
+ const domain=(st,scope)=>JSON.stringify(st[scope==='lunch'?'lunch':'recessCleaning']??null);
+ const generation=st=>JSON.stringify([st.students.map(s=>[s.id,s.no,s.name]),st.logs.find(log=>/^(重置學期|更換班級|由備份還原整個班級)/.test(log.message))?.id||'']);
+ const key=()=> 'zodiac-sprites.activity-drafts.v1.'+(mode==='demo'?'demo':user?.uid||'signed-out')+'.'+LunchEngine.dayKey(Date.now());
+ function load(){
+  const k=key();if(k===loadedKey)return;
+  loadedKey=k;cache=null;storageFailure='';conflicts={};journal={schema:1,scopes:{}};
+  try{const raw=localStorage.getItem(k);if(raw){const parsed=JSON.parse(raw);if(parsed.schema!==1||!parsed.scopes||Object.values(parsed.scopes).some(d=>!Array.isArray(d.ops)||d.ops.length>500||d.ops.some(op=>!localTypes.has(op.type)||op.date!==LunchEngine.dayKey(Date.now()))))throw Error('本機進度格式不符');journal=parsed;}}
+  catch(error){storageFailure=error.message;}
+ }
+ function persist(next){localStorage.setItem(loadedKey,JSON.stringify(next));journal=next;cache=null;storageFailure='';}
+ function prepared(op,st){return Object.hasOwn(op,'expectedRevision')?{...op,expectedRevision:st.revision}:op;}
+ function pending(scope){load();return journal.scopes[scope]?.ops.length||0;}
+ function canUse(){
+  load();if(mode==='cloud'&&user&&cloudReady)readyAccounts.add(user.uid);
+  return !busy&&!storageFailure&&(mode==='demo'?storageOK:mode==='cloud'&&!!user&&(cloudReady||readyAccounts.has(user.uid)));
+ }
+ function read(){
+  load();const fingerprint=JSON.stringify(journal);
+  if(cache&&cacheBase===state&&cacheKey===fingerprint)return cache;
+  let projected=state;conflicts={};
+  for(const scope of ['lunch','recess']){
+   const draft=journal.scopes[scope];if(!draft?.ops.length)continue;
+   if(draft.ops.every(op=>state.opIds.includes(op.id)))continue;
+   try{
+    if(draft.generation!==generation(state))throw Error('班級名單或重置資料已變更');
+    if(draft.baseDomain!==domain(state,scope))throw Error('雲端已有其他裝置更新這份進度');
+    let candidate=projected;
+    for(const op of draft.ops)candidate=E.apply(candidate,prepared(op,candidate));
+    projected=candidate;
+   }catch(error){conflicts[scope]=error.message;}
+  }
+  cache=projected;cacheBase=state;cacheKey=fingerprint;return projected;
+ }
+ function label(scope){
+  read();if(storageFailure)return '本機暫存失敗，請先備份';
+  if(conflicts[scope])return '進度需核對：'+conflicts[scope];
+  const draft=journal.scopes[scope];
+  return draft?.ops.some(op=>!state.opIds.includes(op.id))?'本機已記錄 · '+(scope==='lunch'?'待老師結算儲存':'尚未同步雲端'):(mode==='demo'?'本機已保存':'雲端進度');
+ }
+ function stage(type,data={}){
+  if(!localTypes.has(type))throw Error('這項操作需要老師儲存');
+  if(!canUse())throw Error(storageFailure||'請先載入班級，或等老師儲存完成');
+  const scope=scopeOf(type),before=read();if(conflicts[scope])throw Error(label(scope));
+  const previous=journal.scopes[scope];
+  const existing=previous?.ops.filter(op=>!state.opIds.includes(op.id))||[];
+  if(existing.length>=500)throw Error('本機進度已達上限，請老師先結算或同步');
+  const op={id:uuid(),time:Date.now(),type,date:LunchEngine.dayKey(Date.now()),...data};
+  if(data.expectedRevision!==undefined&&data.expectedRevision!==before.revision)throw Error('進度已有變更，請重新開啟確認');
+  const nextState=E.apply(before,op);
+  const draft={baseDomain:existing.length?previous.baseDomain:domain(state,scope),generation:existing.length?previous.generation:generation(state),ops:[...existing,op]};
+  try{persist({schema:1,scopes:{...journal.scopes,[scope]:draft}});}
+  catch(error){storageFailure=error.message;throw Error('本機暫存失敗，本次點選未套用；請先下載備份。');}
+  cache=nextState;cacheBase=state;cacheKey=JSON.stringify(journal);
+  return op;
+ }
+ async function commit(type,data={},scope=scopeOf(type||'recess-')){
+  const projected=read(),k=loadedKey,epoch=accountEpoch;
+  if(storageFailure||conflicts[scope]){toast(label(scope),true);return null;}
+  if(data.expectedRevision!==undefined&&data.expectedRevision!==projected.revision){toast('進度已有更新，請重新核對後儲存。',true);return null;}
+  if(!canWrite()){toast('雲端尚未可寫入，本機進度仍保留，請連線後再試。',true);return null;}
+  const draft=journal.scopes[scope],ops=(draft?.ops||[]).filter(op=>!state.opIds.includes(op.id));
+  const result=await mutate('activity-batch',{scope,expectedRevision:state.revision,operations:ops,command:type?{id:uuid(),time:Date.now(),type,date:LunchEngine.dayKey(Date.now()),...data}:null});
+  if(result&&accountEpoch===epoch&&key()===k){
+   load();const ids=new Set(ops.map(op=>op.id));const current=journal.scopes[scope];
+   const remaining=(current?.ops||[]).filter(op=>!ids.has(op.id));
+   const scopes={...journal.scopes};if(remaining.length)scopes[scope]={...current,baseDomain:domain(state,scope),ops:remaining};else delete scopes[scope];
+   try{persist({schema:1,scopes});}catch{cache=null;toast('雲端已完成，但本機清理失敗；重新開啟時會依操作代碼避免重複結算。',true);}
+  }
+  return result;
+ }
+ function backup(){load();const blob=new Blob([JSON.stringify({format:'zodiac-activity-drafts-v1',date:LunchEngine.dayKey(Date.now()),journal},null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='打掃午餐本機進度-'+LunchEngine.dayKey(Date.now())+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+ function discard(scope){load();if(!confirm('捨棄這個分頁尚未同步的本機進度？雲端已儲存的資料會保留。建議先下載本機進度備份。'))return;const scopes={...journal.scopes};delete scopes[scope];try{persist({schema:1,scopes});render();}catch(error){toast(error.message,true);}}
+ return {read,stage,commit,canUse,label,pending,backup,discard,isLocal:type=>localTypes.has(type)};
+})();
+
+</script>
 <script>(function(){
 'use strict';
+let state=FastActivity.read();const canWrite=()=>FastActivity.canUse();
 const L=LunchEngine,root=document.createElement('section');root.id='lunchPage';root.hidden=true;root.setAttribute('aria-label','午餐精靈登高');document.body.append(root);
 const nav=document.createElement('button');nav.dataset.view='lunch';nav.className='nav-item';nav.textContent='🍱 午餐登高';
 const kidNav=document.createElement('section');kidNav.className='kid-page-nav';kidNav.setAttribute('aria-label','孩子低位分頁入口');const roomNav=document.querySelector('[data-view="classroom"]');kidNav.append(nav);if(roomNav){kidNav.append(roomNav);roomNav.onclick=()=>showView('classroom');}const petEntry=$('kidSeatEntry');if(petEntry)kidNav.append(petEntry);document.querySelector('.sidebar').append(kidNav);
 function icon(i){const a='<svg class="lunch-task-icon" viewBox="0 0 100 85" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">',b='</svg>';return i===0?a+'<path d="M8 35Q9 29 18 29H47Q56 30 57 37L54 77H11Z" fill="#ffd385" stroke="#b98433" stroke-width="3"/><path d="M17 29Q17 7 34 7Q50 7 48 29" fill="none" stroke="#bd8034" stroke-width="5"/><rect x="20" y="20" width="5" height="34" rx="2" fill="#a0acc0"/><path d="M34 50V20M29 18V30H39V18" fill="none" stroke="#71839d" stroke-width="3"/><path d="M46 2V20M41 15L46 21L51 15" stroke="#765392" stroke-width="3" fill="none"/><path d="M58 50L88 39L98 69L66 80Z" fill="#69b9f1" stroke="#3988bd" stroke-width="3"/><path d="M66 55L89 47M69 64L92 56" stroke="#d3efff" stroke-width="3"/>'+b:a+'<rect x="5" y="8" width="51" height="51" rx="5" fill="#f8edd8" stroke="#a68b66" stroke-width="3"/><path d="M22 8V59M39 8V59M5 25H56M5 42H56" stroke="#bea47e" stroke-width="2"/><path d="M42 46L81 31L96 67L53 81Z" fill="#ffa43e" stroke="#c67a1f" stroke-width="3"/><path d="M52 49L80 40M56 60L85 50" stroke="#ffe0ac" stroke-width="4"/>'+b;}
 const titles=['收餐具、擦桌子','擦九宮格、公共區域'];
-let active=false,panel='seats',who='',actor='',target='',epoch=accountEpoch,lastDay='',feedback='第一次點座號：餐桌完成；第二次：提出清潔檢查。',serviceIds=new Set(),help=false,lastGold=new Set(),flashUntil=new Map(),previewRevision=0,localLock=false,jobsDraft=[],jobsRevision=0;
+let active=false,panel='seats',who='',actor='',target='',epoch=accountEpoch,lastDay='',feedback='點選立即變色，本機記錄；老師結算時儲存雲端。',serviceIds=new Set(),help=false,lastGold=new Set(),flashUntil=new Map(),previewRevision=0,localLock=false,jobsDraft=[],jobsRevision=0;
 const now=()=>Date.now(),today=()=>L.day(state,now()),student=id=>state.students.find(s=>s.id===id),row=id=>today().rows[id]||{},isRole=id=>L.role(state,id,now()),isAbsent=id=>E.isAbsent(state,id,now());
 function name(id){if(id==='teacher')return '老師';const s=student(id);return s?s.no+'號 '+s.name:'老師';}
 function statusText(s){if(isAbsent(s.id))return '請假';const r=row(s.id);return r.pass?'全部完成':r.request?'待檢查':r.one?'餐桌完成':'尚未完成';}
@@ -2328,7 +2430,7 @@ const back=()=>btn('返回座號','back','lunch-back');
 function heading(text,small=''){return '<div class="lunch-dock-title"><span>'+text+'</span><small>'+small+'</small></div>';}
 function petSprite(p){const b=window.ZODIAC_SPRITE_BOUNDS?.[p.src]||[1,1,0,0,1,1];return '<span class="lunch-pet-frame" style="aspect-ratio:'+b[4]+'/'+b[5]+'"><span class="gold-halo" aria-hidden="true"></span><span class="lunch-pet lunch-crop" role="img" aria-label="'+esc(p.name)+'"><img alt="" src="'+p.src+'" style="width:'+b[0]/b[4]*100+'%;height:'+b[1]/b[5]*100+'%;left:'+-b[2]/b[4]*100+'%;top:'+-b[3]/b[5]*100+'%"></span></span>';}
 function structure(){root.innerHTML='<div class="lunch-top"><div class="lunch-clock-box"><div class="lunch-teacher-tools"><button data-lunch-action="exit">← 廣場</button><button data-lunch-action="settings">老師設定</button><button data-lunch-action="help">操作說明</button></div><div class="lunch-date"></div><div class="lunch-now" aria-label="現在時間"></div><div class="lunch-note" id="lunchMode"></div></div><div class="lunch-tasks">'+titles.map((x,i)=>'<article class="lunch-task" data-phase="'+i+'"><small><span>第'+(i+1)+'項</span><span class="lunch-phase-label"></span></small>'+icon(i)+'<div class="lunch-task-title">'+x+'</div><div class="lunch-count"></div></article>').join('')+'</div></div><div class="lunch-roles"></div><div class="lunch-progress"></div><div class="lunch-dock" aria-label="孩子低位操作區"></div>';}
-function clock(){if(!active)return;const t=now(),key=L.dayKey(t);if(key!==lastDay){lastDay=key;panel='seats';who='';target='';lastGold=new Set();renderLunch();return;}root.querySelector('.lunch-now').textContent=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Taipei',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).format(new Date(t));root.querySelector('.lunch-date').textContent=new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',month:'long',day:'numeric',weekday:'long'}).format(new Date(t));const times=L.config(state),phase=L.phase(state,t);root.querySelectorAll('.lunch-task').forEach((e,i)=>{const past=phase===-1||i<phase,current=i===phase;e.classList.toggle('past',past);e.classList.toggle('current',current);e.querySelector('.lunch-phase-label').textContent=past?'仍可完成':current?'★ 現在':'接下來';const seconds=Math.max(0,Math.ceil((Date.parse(key+'T'+times[i]+':00+08:00')-t)/1000)),count=e.querySelector('.lunch-count');count.classList.toggle('urgent',current&&seconds<=60);count.textContent=current?'剩 '+String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0')+' ｜ '+times[i]:times[i]+(past?' 已到・仍可完成':' 前完成');});root.querySelector('#lunchMode').textContent=(mode==='demo'?'示範・本機':'雲端・'+(canWrite()?'已同步':'暫停登記'))+' ｜ '+times[1]+' 準時截止';}
+function clock(){if(!active)return;const t=now(),key=L.dayKey(t);if(key!==lastDay){lastDay=key;panel='seats';who='';target='';lastGold=new Set();renderLunch();return;}root.querySelector('.lunch-now').textContent=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Taipei',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).format(new Date(t));root.querySelector('.lunch-date').textContent=new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',month:'long',day:'numeric',weekday:'long'}).format(new Date(t));const times=L.config(state),phase=L.phase(state,t);root.querySelectorAll('.lunch-task').forEach((e,i)=>{const past=phase===-1||i<phase,current=i===phase;e.classList.toggle('past',past);e.classList.toggle('current',current);e.querySelector('.lunch-phase-label').textContent=past?'仍可完成':current?'★ 現在':'接下來';const seconds=Math.max(0,Math.ceil((Date.parse(key+'T'+times[i]+':00+08:00')-t)/1000)),count=e.querySelector('.lunch-count');count.classList.toggle('urgent',current&&seconds<=60);count.textContent=current?'剩 '+String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0')+' ｜ '+times[i]:times[i]+(past?' 已到・仍可完成':' 前完成');});root.querySelector('#lunchMode').textContent=FastActivity.label('lunch')+' ｜ '+times[1]+' 準時截止';}
 function roles(){const d=today(),complete=L.full(state,now()),box=root.querySelector('.lunch-roles');box.style.gridTemplateColumns='repeat('+(d.leaders.length+1)+',minmax(0,1fr))';box.innerHTML=[d.chiefId,...d.leaders].map((id,i)=>'<div class="lunch-role '+(!i?'chief':'')+'"><strong>'+(!i?'總清潔長':esc(L.jobLabel(L.dayJobs(state,now())[i-1]))+'檢查')+'</strong><b>'+esc(id?name(id):'待選')+'</b><small>'+(!id?'尚未到齊，全班先找總清潔長':!i?(complete?'分工已到齊，依範圍檢查':'職位未滿，全班由我檢查'):complete?'分工開始':'先待命，全班找總清潔長')+'</small></div>').join('');}
 function quote(){serviceIds=new Set([...serviceIds].filter(id=>isRole(id)&&row(id).pass&&!isAbsent(id)));return L.quote(state,now(),[...serviceIds]);}
 function settlementCard(q){
@@ -2350,20 +2452,28 @@ function seatGrid(list,attr){return '<div class="lunch-seat-grid">'+list.map(s=>
 function drawDock(){const dock=root.querySelector('.lunch-dock'),d=today(),s=student(who);
  if(panel==='check'&&!L.eligible(state,actor,now()).length){panel='seats';who='';target='';actor='';}
  if(help){dock.innerHTML=heading('午餐登高・兩次登記、老師統一結算')+'<div class="lunch-actions"><div class="lunch-buttons">'+back()+'</div></div>';return;}
- if(panel==='settings'){dock.innerHTML=heading('老師設定・24小時制','例如12:20；不使用上午／下午時間欄')+'<div class="lunch-actions"><div class="lunch-settings">'+L.config(state).map((v,i)=>'<label>第'+(i+1)+'項<input type="text" inputmode="numeric" maxlength="5" id="lunchTime'+i+'" aria-label="第'+(i+1)+'項時間" placeholder="12:20" value="'+esc(v)+'"></label>').join('')+'</div><div class="lunch-buttons">'+btn('儲存時間','save-times','primary')+btn('清潔長人數與分工','job-settings')+btn('老師檢查','teacher-check')+btn('退回重做','teacher-return','warn')+btn('結算今日綠點','settle','pass')+btn('重置今天清理','reset-day','warn')+(L.canUndoReset(state,now())?btn('復原上次重置','undo-reset'):'')+back()+'</div><p>準時完成2點、清潔長完成職務總共3點、超時完成1點。只有老師確認結算才發點。</p></div>';return;}
+ if(panel==='settings'){dock.innerHTML=heading('老師設定・24小時制','例如12:20；不使用上午／下午時間欄')+'<div class="lunch-actions"><div class="lunch-settings">'+L.config(state).map((v,i)=>'<label>第'+(i+1)+'項<input type="text" inputmode="numeric" maxlength="5" id="lunchTime'+i+'" aria-label="第'+(i+1)+'項時間" placeholder="12:20" value="'+esc(v)+'"></label>').join('')+'</div><div class="lunch-buttons">'+btn('儲存時間','save-times','primary')+btn('清潔長人數與分工','job-settings')+btn('老師檢查','teacher-check')+btn('退回重做','teacher-return','warn')+btn('結算今日綠點','settle','pass')+btn('下載本機進度','draft-backup')+btn('捨棄本機進度','draft-discard','warn')+btn('重置今天清理','reset-day','warn')+(L.canUndoReset(state,now())?btn('復原上次重置','undo-reset'):'')+back()+'</div><p>準時完成2點、清潔長完成職務總共3點、超時完成1點。只有老師確認結算才發點。</p></div>';return;}
  if(panel==='job-settings'){dock.innerHTML=heading('老師設定・分清潔長人數與工作','今天起生效；總清潔長另外1位')+'<div class="lunch-actions"><label class="lunch-job-count">分清潔長人數 <select id="lunchJobCount" aria-label="分清潔長人數">'+Array.from({length:10},(_,i)=>'<option value="'+(i+1)+'" '+(jobsDraft.length===i+1?'selected':'')+'>'+(i+1)+'位</option>').join('')+'</select></label><p>在上方設定各職位。座號不可重疊；沒分配到範圍的孩子仍找總清潔長。全部職位到齊才開始分流。</p><div class="lunch-buttons">'+btn('儲存人數與分工','save-jobs','primary')+back()+'</div></div>';return;}
  if(panel==='reset-confirm'){
 dock.innerHTML=heading('重置今天的清理工作','只重置今天，不清空名單或其他日期')+'<div class="lunch-actions"><h3>今天的進度與清潔長分工全部重來？</h3><p>已發點數先保留；之後依新結果結算差額，不會重複發點。孩子尚未重新登記前，可從老師設定復原本次重置。</p><div class="lunch-buttons">'+btn('確定重置今天','confirm-reset','warn')+back()+'</div></div>';return;}
- if(panel==='settle'){const rows=quote(),roles=rows.filter(q=>q.role),plus=rows.reduce((a,q)=>a+Math.max(0,q.delta),0),minus=rows.reduce((a,q)=>a+Math.max(0,-q.delta),0);previewRevision=state.revision;dock.innerHTML=heading('老師統一結算・請核對上方每人點數','再結算只補差額，不重複發點')+'<div class="lunch-service-checks">'+roles.map(q=>'<label><input type="checkbox" data-lunch-service="'+q.id+'" '+(q.service?'checked':'')+' '+(!q.done||isAbsent(q.id)?'disabled':'')+'>'+q.no+'號職務完成</label>').join('')+'</div><div class="lunch-settle-summary">'+settlementSummary(rows,plus,minus)+'</div><div class="lunch-buttons">'+btn('全部職務完成','all-service')+btn(plus||minus?'確認結算':'目前無需發點','confirm-settle','primary',plus||minus?'':'disabled')+back()+'</div>';return;}
+ if(panel==='settle'){const rows=quote(),roles=rows.filter(q=>q.role),plus=rows.reduce((a,q)=>a+Math.max(0,q.delta),0),minus=rows.reduce((a,q)=>a+Math.max(0,-q.delta),0);previewRevision=state.revision;dock.innerHTML=heading('老師統一結算・請核對上方每人點數','再結算只補差額，不重複發點')+'<div class="lunch-service-checks">'+roles.map(q=>'<label><input type="checkbox" data-lunch-service="'+q.id+'" '+(q.service?'checked':'')+' '+(!q.done||isAbsent(q.id)?'disabled':'')+'>'+q.no+'號職務完成</label>').join('')+'</div><div class="lunch-settle-summary">'+settlementSummary(rows,plus,minus)+'</div><div class="lunch-buttons">'+btn('全部職務完成','all-service')+btn(plus||minus?'確認結算並儲存':FastActivity.pending('lunch')?'儲存目前進度':'目前無需發點','confirm-settle','primary',plus||minus||FastActivity.pending('lunch')?'':'disabled')+back()+'</div>';return;}
  if(panel==='return'){dock.innerHTML=heading('老師退回・任何孩子均可選，包括清潔長','退回藍色，保留第一項；點數於結算時核對')+seatGrid(state.students,'data-lunch-return')+'<div class="lunch-buttons">'+back()+'</div>';return;}
  if(panel==='return-confirm'){const x=student(target);if(!x){panel='seats';drawDock();return;}dock.innerHTML=child(x,'<h3>退回重新打掃？</h3><p>金光與通過狀態會取消，需重新提出檢查。清潔長保留職務，重做後找老師複檢。</p><div class="lunch-buttons">'+btn('確認退回','retry','warn')+back()+'</div>');return;}
  if(panel==='check'){const targets=L.eligible(state,actor,now()),chief=actor===d.chiefId,full=L.full(state,now()),job=chief?'總清潔長':actor==='teacher'?'老師':L.jobLabel(L.dayJobs(state,now())[d.leaders.indexOf(actor)]);dock.innerHTML=heading(esc(name(actor))+'・'+esc(job)+'檢查',chief&&!full?'點座號後選擇通過並擔任，或通過不擔任':'現場檢查確認後，點座號直接通過')+(targets.length?seatGrid(targets,'data-lunch-inspect'):'<div class="lunch-actions"><h3>'+(chief&&full?'分工已到齊；未分配範圍的孩子仍由總清潔長檢查。':L.dayJobs(state,now())[d.leaders.indexOf(actor)]?.type==='cloth'?'負責抹布檢查，完成後由老師結算。':'目前沒有待檢查名單。')+'</h3></div>')+'<div class="lunch-buttons">'+back()+'</div>';return;}
  if(panel==='decision'){const x=student(target);if(!x){panel='check';drawDock();return;}const teacher=actor==='teacher',available=!L.full(state,now())&&actor===d.chiefId,timely=row(x.id).request<=L.deadline(state,now());dock.innerHTML=child(x,'<h3>確認 '+x.no+'號清潔通過</h3><p>'+(available?'下一個職務：'+esc(L.jobLabel(L.dayJobs(state,now())[d.leaders.indexOf('')])):teacher?'第一位可指定總清潔長；其他人可直接通過。':'')+'</p><div class="lunch-buttons">'+(available?btn('通過並擔任分清潔長','approve-role','primary',timely?'':'disabled'):'')+(teacher&&!d.chiefId?btn('通過並指定總清潔長','appoint','primary',timely?'':'disabled'):'')+btn(available?'通過，不擔任':'檢查通過','approve','pass')+btn('返回檢查名單','back-check')+'</div>');return;}
 
  panel='seats';dock.innerHTML=heading('按自己的座號，完成一項點一次',esc(feedback))+seatGrid(state.students,'data-lunch-seat')+'<div class="lunch-dock-footer"><span>'+esc(feedback)+'</span>'+btn('清潔長檢查入口','role-pick','small')+'</div>';}
-function renderLunch(){if(!active)return;if(epoch!==accountEpoch){epoch=accountEpoch;panel='seats';who='';target='';actor='';help=false;lastGold=new Set(state.students.filter(s=>row(s.id).pass).map(s=>s.id));}roles();board();drawDock();clock();}
-function showHelp(){root.querySelector('.lunch-help')?.remove();if(!help)return;const e=document.createElement('article');e.className='lunch-help';e.innerHTML='<h2>兩次登記・通過就金光登頂</h2><ol><li>第一次點自己的座號，直接登記收餐具、擦桌子完成：綠色變藍色。</li><li>第二次點座號，提出清潔檢查：變紫色，主畫面標示找誰。</li><li>只要任何分清潔長未到齊，全班先找總清潔長；總清潔長在下方自己的座號或「清潔長檢查入口」開名單。</li><li>總清潔長點座號，選「通過並擔任分清潔長」或「通過，不擔任」。兩者都變金色；願意擔任的人依序取得老師設定的職務。</li><li>設定的職位全部就位後，依老師設定的座號區間分流，點名單中的座號直接通過；抹布職位不分學生。未分配範圍的孩子仍找總清潔長。已金色者免重複檢查。</li><li>老師可退回任何孩子重做；清潔長保留職務，但本人重新整理後由老師複檢。</li><li>老師最後結算：時間內完成2點、完成職務的清潔長總共3點、超時完成1點。先看每人點數、勾選完成職務的清潔長，再確認。已領過只算差額，不重複給。</li></ol><p>時間以第二次提出檢查的時間為準，排隊不吃虧；退回重做後以新申請時間計。時鐘不讀寫雲端。共用白板以現場信任方式操作。</p>';root.append(e);}
-async function send(type,data={}){if(localLock||!canWrite())return null;localLock=true;try{const result=await mutate(type,{date:L.dayKey(now()),...data});feedback=result?'已保存':'未保存，請確認連線或操作條件。';renderLunch();return result;}finally{localLock=false;root.classList.remove('saving');}}
+function renderLunch(){if(!active)return;state=FastActivity.read();if(epoch!==accountEpoch){epoch=accountEpoch;panel='seats';who='';target='';actor='';help=false;lastGold=new Set(state.students.filter(s=>row(s.id).pass).map(s=>s.id));}roles();board();drawDock();clock();}
+function showHelp(){root.querySelector('.lunch-help')?.remove();if(!help)return;const e=document.createElement('article');e.className='lunch-help';e.innerHTML='<h2>兩次登記・通過就金光登頂</h2><ol><li>第一次點自己的座號，直接登記收餐具、擦桌子完成：綠色變藍色。</li><li>第二次點座號，提出清潔檢查：變紫色，主畫面標示找誰。</li><li>只要任何分清潔長未到齊，全班先找總清潔長；總清潔長在下方自己的座號或「清潔長檢查入口」開名單。</li><li>總清潔長點座號，選「通過並擔任分清潔長」或「通過，不擔任」。兩者都變金色；願意擔任的人依序取得老師設定的職務。</li><li>設定的職位全部就位後，依老師設定的座號區間分流，點名單中的座號直接通過；抹布職位不分學生。未分配範圍的孩子仍找總清潔長。已金色者免重複檢查。</li><li>老師可退回任何孩子重做；清潔長保留職務，但本人重新整理後由老師複檢。</li><li>老師最後結算：時間內完成2點、完成職務的清潔長總共3點、超時完成1點。先看每人點數、勾選完成職務的清潔長，再確認。已領過只算差額，不重複給。</li></ol><p>時間以第二次提出檢查的時間為準，排隊不吃虧；退回重做後以新申請時間計。時鐘不讀寫雲端。共用白板以現場信任方式操作。孩子點選會立即變色並記錄在這台瀏覽器，老師結算時才將進度與綠燈一起儲存至雲端。</p>';root.append(e);}
+async function send(type,data={}){
+ if(FastActivity.isLocal(type)){
+  try{const result=FastActivity.stage(type,{date:L.dayKey(now()),...data});state=FastActivity.read();feedback=FastActivity.label('lunch');renderLunch();return result;}
+  catch(error){toast(error.message,true);feedback=error.message;renderLunch();return null;}
+ }
+ if(localLock)return null;localLock=true;
+ try{const result=await FastActivity.commit(type,{date:L.dayKey(now()),...data},'lunch');state=FastActivity.read();feedback=result?(mode==='demo'?'已保存至本機':'已保存至雲端'):'尚未完成儲存，本機進度保留。';renderLunch();return result;}
+ finally{localLock=false;root.classList.remove('saving');}
+}
 function backToSeats(){help=false;showHelp();panel='seats';who='';target='';drawDock();board();}
 async function inspect(id){target=id;if(actor==='teacher'||actor===today().chiefId&&!L.full(state,now())){panel='decision';drawDock();}else{await send('lunch-approve',{studentId:id,actorId:actor});panel='check';drawDock();}}
 function readJobsDraft(){root.querySelectorAll('[data-job-label]').forEach(e=>jobsDraft[Number(e.dataset.jobLabel)].label=e.value.trim());root.querySelectorAll('[data-job-from]').forEach(e=>jobsDraft[Number(e.dataset.jobFrom)].from=Number(e.value));root.querySelectorAll('[data-job-to]').forEach(e=>jobsDraft[Number(e.dataset.jobTo)].to=Number(e.value));}
@@ -2371,7 +2481,7 @@ root.addEventListener('change',e=>{if(e.target.id==='lunchJobCount'){readJobsDra
 if(e.target.dataset.jobScope!==undefined){readJobsDraft();const job=jobsDraft[Number(e.target.dataset.jobScope)];job.scope=e.target.value;if(job.scope==='range'){job.from=job.from||1;job.to=job.to||1;}else{delete job.from;delete job.to;}board();return;}
 const id=e.target.dataset.lunchService;if(id){e.target.checked?serviceIds.add(id):serviceIds.delete(id);board();drawDock();}});
 root.addEventListener('click',async e=>{
- if(localLock||busy)return;const seat=e.target.closest('[data-lunch-seat]'),check=e.target.closest('[data-lunch-inspect]'),ret=e.target.closest('[data-lunch-return]'),button=e.target.closest('[data-lunch-action]');
+ if(localLock||busy)return;state=FastActivity.read();const seat=e.target.closest('[data-lunch-seat]'),check=e.target.closest('[data-lunch-inspect]'),ret=e.target.closest('[data-lunch-return]'),button=e.target.closest('[data-lunch-action]');
  if(seat){who=seat.dataset.lunchSeat;const r=row(who);if(isRole(who)&&r.pass){actor=who;panel='check';drawDock();return;}panel='seats';if(!r.one){const saved=await send('lunch-step',{studentId:who,step:1});if(saved)feedback=(student(who)?.no||'')+'號餐桌完成，繼續清潔。';}else{const saved=r.request?true:await send('lunch-step',{studentId:who,step:2});if(saved){const next=row(who);feedback=next.pass?(student(who)?.no||'')+'號已全部完成，等待老師結算。':(student(who)?.no||'')+'號待檢查，請找 '+name(L.checker(state,who,now()))+'。';}}drawDock();return;}
  if(check){await inspect(check.dataset.lunchInspect);return;}if(ret){target=ret.dataset.lunchReturn;panel='return-confirm';drawDock();return;}
  if(!button||button.disabled)return;const action=button.dataset.lunchAction;
@@ -2390,6 +2500,7 @@ root.addEventListener('click',async e=>{
 await send('lunch-settings',{times:[0,1].map(i=>root.querySelector('#lunchTime'+i).value.trim())});return;}
  if(action==='settle'){serviceIds=new Set(Object.keys(today().service).filter(id=>today().service[id]));panel='settle';board();drawDock();return;}
  if(action==='all-service'){serviceIds=new Set(state.students.filter(s=>isRole(s.id)&&row(s.id).pass&&!isAbsent(s.id)).map(s=>s.id));board();drawDock();return;}
+ if(action==='draft-backup'){FastActivity.backup();return;}if(action==='draft-discard'){FastActivity.discard('lunch');renderLunch();return;}
  if(action==='confirm-settle'){await send('lunch-settle',{actorId:'teacher',expectedRevision:previewRevision,serviceIds:[...serviceIds]});return;}
  if(action==='retry'){if(await send('lunch-retry',{studentId:target,actorId:'teacher'})){panel='return';drawDock();}return;}
  if(['approve','approve-role','appoint'].includes(action)){const ok=await send(action==='appoint'?'lunch-appoint':'lunch-approve',{studentId:target,actorId:actor,volunteer:action==='approve-role'});if(ok){panel='check';target='';drawDock();}return;}
@@ -2404,9 +2515,10 @@ structure();nav.onclick=()=>showView('lunch');setInterval(clock,1000);
 
 (function(){
 'use strict';
+let state=FastActivity.read();const canWrite=()=>FastActivity.canUse();
 const R=RecessCleaning;
 const page=document.createElement('section');page.id='recessPage';page.hidden=true;
-page.innerHTML='<div class="recess-top"><h1>下課打掃</h1><span id="recessRound"></span><button id="recessTeacher" class="button small ghost">指定負責人</button><button id="recessNewRound" class="button small ghost">開始新一輪</button><button id="recessPerspective" class="button small ghost">換成老師視角</button><button id="recessExit" class="button small ghost">返回廣場</button></div><div class="recess-stage"><div id="recessSceneTools"><button id="recessAssign" class="button small">指定負責人</button><button id="recessSave" class="button small" hidden>儲存</button><button id="recessCancel" class="button small ghost" hidden>取消</button><span id="recessEditHint" hidden>點橫列可一次指定各家，也可點座位更換</span></div><div id="recessRowTools"></div><canvas id="recessCanvas" aria-hidden="true"></canvas><div id="recessSeatLabels" aria-label="打掃座位圖"></div></div><p id="recessNotice" role="status">紅色待檢查，綠色已通過。金光座號是檢查負責人。</p><div id="recessSettings" hidden></div><div id="recessDock" aria-label="各組打掃檢查座號"></div>';
+page.innerHTML='<div class="recess-top"><h1>下課打掃</h1><span id="recessRound"></span><button id="recessTeacher" class="button small ghost">指定負責人</button><button id="recessSync" class="button small ghost">同步進度</button><button id="recessBackup" class="button small ghost">備份本機進度</button><button id="recessDiscard" class="button small ghost">捨棄本機進度</button><button id="recessNewRound" class="button small ghost">開始新一輪</button><button id="recessPerspective" class="button small ghost">換成老師視角</button><button id="recessExit" class="button small ghost">返回廣場</button></div><div class="recess-stage"><div id="recessSceneTools"><button id="recessAssign" class="button small">指定負責人</button><button id="recessSave" class="button small" hidden>儲存</button><button id="recessCancel" class="button small ghost" hidden>取消</button><span id="recessEditHint" hidden>點橫列可一次指定各家，也可點座位更換</span></div><div id="recessRowTools"></div><canvas id="recessCanvas" aria-hidden="true"></canvas><div id="recessSeatLabels" aria-label="打掃座位圖"></div></div><p id="recessNotice" role="status">紅色待檢查，綠色已通過。金光座號是檢查負責人。</p><div id="recessSettings" hidden></div><div id="recessDock" aria-label="各組打掃檢查座號"></div>';
 document.body.append(page);
 const nav=document.createElement('button');nav.dataset.view='recess';nav.className='nav-item';nav.textContent='🧹 下課打掃';
 const navHost=document.querySelector('.kid-page-nav')||$('nav');
@@ -2451,11 +2563,11 @@ function renderSettings(){
 }
 
 function renderRecess(){
- if(!active)return;
+ if(!active)return;state=FastActivity.read();
  if(epoch!==accountEpoch){epoch=accountEpoch;editing=null;notice('帳號已切換，請重新確認設定。');}
  const groups=R.groups(state),now=Date.now(),progress=R.day(state,now);
- $('recessRound').textContent=R.key(now)+' · '+state.students.filter(s=>!E.isAbsent(state,s)&&progress.passed.includes(s.id)).length+' 位通過';
- $('recessTeacher').disabled=locked||!canWrite();$('recessNewRound').disabled=locked||!canWrite();
+ $('recessRound').textContent=R.key(now)+' · '+state.students.filter(s=>!E.isAbsent(state,s)&&progress.passed.includes(s.id)).length+' 位通過 · '+FastActivity.label('recess');
+ $('recessSync').disabled=locked||!canWrite();$('recessTeacher').disabled=locked||!canWrite();$('recessNewRound').disabled=locked||!canWrite();
  $('recessPerspective').textContent=mirrored?'換成學生視角':'換成老師視角';
  $('recessDock').style.setProperty('--recess-groups',String(groups.length||1));
  $('recessDock').innerHTML=groups.map(group=>{
@@ -2468,14 +2580,18 @@ function renderRecess(){
  renderSettings();paint();
 }
 async function send(type,data){
- if(locked||!canWrite())return null;
- locked=true;const beforeEpoch=accountEpoch;renderRecess();
- try{
-  const saved=await mutate(type,{date:R.key(Date.now()),...data});
-  if(beforeEpoch===accountEpoch&&saved)notice(type==='recess-pass'?(find(data.studentId)?.no+' 號'+(data.passed?'已通過，可以下課。':'改回待檢查。')):type==='recess-reset'?'新一輪開始，出席同學恢復紅色。':'負責人已儲存。');
-  return saved;
- }finally{locked=false;renderRecess();}
+ if(FastActivity.isLocal(type)){
+  try{const saved=FastActivity.stage(type,{date:R.key(Date.now()),...data});state=FastActivity.read();notice(type==='recess-pass'?(find(data.studentId)?.no+' 號'+(data.passed?'已通過，可以下課。':'改回待檢查。'))+'（本機已記錄）':'新一輪開始，本機已記錄。');renderRecess();return saved;}
+  catch(error){toast(error.message,true);notice(error.message);renderRecess();return null;}
+ }
+ if(locked)return null;locked=true;renderRecess();
+ try{const saved=await FastActivity.commit(type==='activity-sync-recess'?null:type,{date:R.key(Date.now()),...data},'recess');state=FastActivity.read();notice(saved?(mode==='demo'?'已儲存至本機。':'負責人與打掃進度已儲存至雲端。'):'尚未完成儲存，本機進度保留。');return saved;}
+ finally{locked=false;renderRecess();}
 }
+$('recessSync').onclick=()=>send('activity-sync-recess',{});
+$('recessBackup').onclick=()=>FastActivity.backup();
+$('recessDiscard').onclick=()=>FastActivity.discard('recess');
+
 $('recessTeacher').onclick=()=>{
  if(locked||!canWrite())return;
  const groups=R.groups(state,'family');
